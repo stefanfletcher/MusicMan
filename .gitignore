@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.env
+.env.*
+playlist.json
+listening-test.json
+env.txt
+*.env

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I Am the Music Man</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+</head>
+<body>
+<div class="screen">
+  <section class="join" style="display:flex;flex-direction:column;gap:18px">
+    <h1 class="title" style="font-size:40px"><span>I Am the Music Man</span></h1>
+    <div class="qr" id="qr" aria-label="QR code to join the game"></div>
+    <p class="display" style="margin:0;font-size:22px;text-align:center">Scan to join</p>
+    <div class="card" style="display:flex;flex-direction:column;gap:10px">
+      <span class="muted">No phone? Open this link on a laptop or tablet:</span>
+      <span class="link" id="link"></span>
+      <button class="small" id="copy" type="button">Copy link</button>
+    </div>
+    <p class="muted" style="margin:0;text-align:center">Everyone joins this Wi-Fi first · up to 15 players</p>
+  </section>
+  <section class="lobbyPanel" style="display:flex;flex-direction:column;gap:20px">
+    <h2 class="display" style="font-size:32px" id="heading">Waiting for players</h2>
+    <p class="muted" style="font-size:20px;margin:0" id="status"></p>
+    <button class="btn spotify hidden" id="sound" type="button" style="max-width:520px">Click here to turn on the sound</button>
+    <button class="btn ghost hidden" id="testsound" type="button" style="max-width:520px">Play a test clip</button>
+    <ul class="players" id="players"></ul>
+  </section>
+  <section id="roundPanel" class="hidden" aria-live="polite"></section>
+</div>
+<script src="/common.js"></script>
+<script src="/round.js"></script>
+<script src="/frog.js"></script>
+<script src="/pip.js"></script>
+<script src="/music.js"></script>
+</body>
+</html>
